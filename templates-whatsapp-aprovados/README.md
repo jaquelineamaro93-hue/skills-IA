@@ -34,3 +34,6 @@ Depois é só pedir: *"Cria um template de confirmação de consulta com botões
 ## Licença e crédito
 Criado por **Jaqueline Amaro**. Uso livre e sem fins comerciais, **desde que você dê o crédito** (CC BY-NC 4.0).
 Para vender ou usar com clientes pagos, fale comigo pelo [LinkedIn](https://www.linkedin.com/in/jaquelineamaro/). Detalhes em [LICENSE.md](LICENSE.md).
+
+## Versão guiada, sem programar
+Quer descobrir se é Utility, Marketing ou Autenticação e sair com o código pronto? Use a página: [jaquelineamaro.com.br/templates-whatsapp](https://www.jaquelineamaro.com.br/templates-whatsapp/).
