@@ -15,7 +15,7 @@ Skills para Claude Code e Codex, construídas e testadas em projetos reais por *
 | [`planilha-de-growth`](planilha-de-growth/) | Monta a planilha central de growth da marca: tarefas, calendário comercial, preço e margem com cupom, concorrentes, influenciadores, criativos, réguas de CRM, eventos e brindes, com fórmulas e alertas. |
 | [`planejamento-estrategico`](planejamento-estrategico/) | Planeja a área do porquê até o OKR de cada pessoa: Casa da Estratégia, jornada, contexto, métricas de input e output, árvore de objetivos, OKRs com acompanhamento mensal e IA como parceira de pensamento. |
 | [`meta-ads`](meta-ads/) | Especialista em Meta Ads: contexto da marca e ICP, ângulos e ganchos, diagnóstico de campanhas (cortar, manter ou escalar), custo real por lead qualificado cruzando com o CRM, anúncio x página, plano de 90 dias, montagem de campanha, checagem de política do Meta e das regras brasileiras e briefing de criativos. |
-| [`templates-whatsapp-aprovados`](templates-whatsapp-aprovados/) | Templates UTILITY do WhatsApp Business (Meta) prontos para aprovação: texto, variáveis, botões, payload JSON e checklist. |
+| [`templates-whatsapp-aprovados`](templates-whatsapp-aprovados/) | Templates UTILITY do WhatsApp Business (Meta) prontos para aprovação: texto, variáveis, botões, payload JSON e checklist. Versão guiada (Utility x Marketing): [jaquelineamaro.com.br/templates-whatsapp](https://www.jaquelineamaro.com.br/templates-whatsapp/). |
 
 ## Plugins (Claude Cowork e Claude Code)
 | Plugin | O que faz |
