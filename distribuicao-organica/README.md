@@ -1,0 +1,48 @@
+# Distribuição orgânica
+
+Leva um produto digital a mais gente sem pagar anúncio no começo: posta em volume para aprender rápido, testa ganchos, repete o que passou do normal, leva a mesma peça a todas as redes, vende para empresa por mensagem e só depois libera anúncio pago.
+
+Serve para qualquer produto digital: app, SaaS, curso, comunidade ou ferramenta.
+
+## Checklist: o que você precisa antes de começar
+- [ ] Uma frase sobre o produto: o que é, para quem e o que a pessoa ganha
+- [ ] Um link por rede (ou UTM), para saber de onde veio cada visita
+- [ ] As contas que você já tem e quantos seguidores cada uma tem
+- [ ] De 20 a 30 perfis de referência, do seu nicho e de fora dele
+- [ ] O estilo da marca: cores, fonte, filtro, legenda e tom de voz
+- [ ] Os números de hoje: visitas, cadastros, quem usou e quem pagou
+- [ ] Se vende para empresa: quem compra e por qual canal
+
+Não precisa de API paga nem de programa novo. O script opcional roda com Python 3, sem dependências.
+
+## Como usar
+1. Peça ao Claude (ou ao Codex): "quero fazer a distribuição do meu produto". A skill começa pelas 7 perguntas.
+2. Receba a ficha dos canais, a pauta da semana e o modelo do relatório de segunda.
+3. Toda segunda, exporte os posts numa planilha (modelo em `references/papeis-e-semana.md`) e rode:
+
+```bash
+python3 -I scripts/acima_do_normal.py posts.csv
+```
+
+4. Veja uma primeira semana completa em `examples/semana-1-exemplo.md`.
+
+## O que tem aqui
+```
+distribuicao-organica/
+├── SKILL.md                      o fluxo e as 12 regras
+├── references/
+│   ├── entrevista.md             as 7 perguntas e o que fazer com cada resposta
+│   ├── metodo.md                 cada regra com o porquê, o como e o erro comum
+│   ├── papeis-e-semana.md        pesquisador, redator, social media, atendimento e analista
+│   └── fichas-de-canal.md        a ficha de cada canal e as mensagens para empresa
+├── scripts/acima_do_normal.py    acha os posts que passaram de 2x o normal
+└── examples/
+    ├── semana-1-exemplo.md       teste com um produto fictício
+    └── posts-exemplo.csv         planilha de exemplo para o script
+```
+
+## O que a skill não faz
+Não cria pessoas falsas fingindo ser clientes, não publica como robô, não pede senha e não manda mensagem em massa sem base legal. Quem aprova e publica é sempre uma pessoa.
+
+## Licença
+CC BY-NC 4.0, com crédito à autora. Uso comercial mediante autorização. Veja `LICENSE.md`.
