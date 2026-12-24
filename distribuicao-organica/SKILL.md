@@ -33,7 +33,7 @@ Detalhe e exemplos em `references/metodo.md`.
 8. **Marca pessoal dos fundadores.** Contar a construção de verdade: o que aconteceu com um cliente, o que deu errado e foi consertado, o número da semana. 3 posts por semana por fundador. A skill escreve o rascunho, a pessoa grava ou aprova.
 9. **Para empresa, volume medido.** A régua é 1%: mil mensagens para 5 vendas já é bom. Uma lista por semana, mensagem curta com o vídeo vencedor da semana e a conta de quantos responderam.
 10. **Pago só depois.** Anúncio e criador de conteúdo pago entram só quando um post já passou do normal várias vezes, e o anúncio usa exatamente esse post.
-11. **Conta nova se aquece.** De 3 a 5 dias usando a conta de 20 a 30 minutos por dia (curtir, salvar, seguir perfis do assunto) antes do primeiro post. Depois: 1 post no primeiro dia, 2 no segundo, 3 no terceiro. Quem aquece é uma pessoa, não um robô.
+11. **Conta nova se aquece.** De 3 a 5 dias usando a conta de 20 a 30 minutos por dia (curtir, salvar, seguir perfis do assunto) antes do primeiro post. Depois: 1 post no primeiro dia, 2 no segundo, 3 no terceiro. Quem aquece é uma pessoa, não um robô. Checklist dia a dia por rede, sinais de conta pronta e o que fazer se o alcance travar em `references/aquecimento.md`.
 12. **Identidade própria.** Volume sem perder o estilo: mesma paleta, filtro e legenda em tudo.
 
 **"Passou do normal"** = visualizações maiores que 2 vezes a mediana dos últimos 20 posts daquela conta. Para calcular: `python3 -I scripts/acima_do_normal.py posts.csv`.
@@ -92,6 +92,7 @@ Ordem sugerida:
 | `references/entrevista.md` | No começo, para fazer as perguntas |
 | `references/metodo.md` | Para explicar ou aplicar cada regra |
 | `references/papeis-e-semana.md` | Para rodar a semana e montar o relatório |
+| `references/aquecimento.md` | Antes de começar uma conta nova, ou quando o alcance travar |
 | `references/fichas-de-canal.md` | Para montar a ficha de cada canal e as mensagens para empresa |
 | `scripts/acima_do_normal.py` | Para achar os posts que passaram de 2 vezes o normal |
 | `examples/semana-1-exemplo.md` | Para ver a primeira semana pronta de um produto fictício |

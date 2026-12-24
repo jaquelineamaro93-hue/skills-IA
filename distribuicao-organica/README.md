@@ -34,6 +34,7 @@ distribuicao-organica/
 │   ├── entrevista.md             as 7 perguntas e o que fazer com cada resposta
 │   ├── metodo.md                 cada regra com o porquê, o como e o erro comum
 │   ├── papeis-e-semana.md        pesquisador, redator, social media, atendimento e analista
+│   ├── aquecimento.md            conta nova: preparo, checklist por rede, sinais e alcance travado
 │   └── fichas-de-canal.md        a ficha de cada canal e as mensagens para empresa
 ├── scripts/acima_do_normal.py    acha os posts que passaram de 2x o normal
 └── examples/
