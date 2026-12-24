@@ -26,6 +26,16 @@ python3 -I scripts/acima_do_normal.py posts.csv
 
 4. Veja uma primeira semana completa em `examples/semana-1-exemplo.md`.
 
+## Conta nova? Aqueça antes de postar
+Antes do primeiro post, a conta passa de 3 a 5 dias sendo usada por uma pessoa, de 20 a 30 minutos por dia: assistir, curtir, salvar, comentar e seguir perfis do assunto. Depois, 1 post no primeiro dia, 2 no segundo e 3 no terceiro.
+
+O guia completo está em [`references/aquecimento.md`](references/aquecimento.md):
+- **Antes de aquecer:** nome igual em todas as redes, foto, bio de uma linha, link, conta profissional e verificação em duas etapas.
+- **Checklist dia a dia** para Instagram, TikTok, YouTube Shorts e LinkedIn.
+- **Sinais de que a conta está pronta:** o feed já mostra o seu assunto, quem não segue já vê seus posts e nenhum aviso de bloqueio apareceu.
+- **Se o alcance travar:** o que olhar e o que fazer em cada caso.
+- **O que nunca fazer:** comprar seguidores, grupo de troca de curtidas ou robô para seguir e deixar de seguir.
+
 ## O que tem aqui
 ```
 distribuicao-organica/
