@@ -66,6 +66,7 @@ Cada regra tem o porquê, como fazer e o erro mais comum.
 ## 11. Conta nova se aquece
 - **Como:** de 3 a 5 dias usando a conta de 20 a 30 minutos por dia: curtir, salvar, comentar e seguir perfis do assunto. Depois, 1 post no primeiro dia, 2 no segundo, 3 no terceiro.
 - **Quem faz é uma pessoa.** Nada de robô, automação de curtidas ou compra de seguidores.
+- Passo a passo completo por rede em `references/aquecimento.md`.
 
 ## 12. Identidade própria
 - **Como:** um guia de uma página com 2 ou 3 cores, 1 fonte, 1 filtro e o jeito da legenda (tamanho, tom, terminar com pergunta). Todo post passa por ele.
