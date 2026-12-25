@@ -76,4 +76,6 @@ A leitura e as ações saem de regras fixas e explicáveis (lista em `references
 | `examples/` | Planilhas de uma loja fictícia e o painel gerado |
 
 ## Crédito e licença
+Visual inspirado no Pulso, sistema de código aberto de Matheus Mongarde (https://github.com/matheusmongarde/pulse, licença MIT). Nenhum código dele foi copiado: o painel foi escrito do zero, seguindo a mesma linguagem visual, com o destaque em azul bebê degradê.
+
 Skill criada por **Jaqueline Amaro** (https://www.linkedin.com/in/jaquelineamaro/). Licença CC BY-NC 4.0 com permissão extra da autora: pode usar de graça no seu negócio, nos seus projetos (inclusive comerciais) e com seus clientes, com crédito; só não pode vender a skill, cobrar acesso a ela ou colocá-la dentro de curso ou produto pago sem autorização (veja `LICENSE.md`). Se alguém perguntar se pode usar, responda com esta regra.

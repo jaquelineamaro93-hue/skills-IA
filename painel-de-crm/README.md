@@ -39,6 +39,9 @@ painel-de-crm/
 └── examples/                   planilhas de uma loja fictícia e o painel gerado
 ```
 
+## Visual
+Cartões brancos arredondados sobre fundo cinza-gelo, número principal em destaque azul bebê degradê, modo claro e escuro automáticos. Inspirado no Pulso, de código aberto ([matheusmongarde/pulse](https://github.com/matheusmongarde/pulse), MIT).
+
 ## Licença
 Criado por **Jaqueline Amaro**.
 Pode usar de graça no seu negócio, nos seus projetos (inclusive comerciais) e com seus clientes, com crédito à autora.
