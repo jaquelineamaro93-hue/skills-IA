@@ -70,3 +70,6 @@ Se a busca precisar cruzar mais de uma fonte e explicar o motivo de cada escolha
 | `references/passos-prontos.md` | Os textos dos quatro passos, para copiar |
 | `references/acompanhamento.md` | Planilha de candidaturas e indicadores de conversão |
 | `examples/resumo-diario.md` | Exemplo de resumo que o agente devolve todo dia |
+
+## Crédito e licença
+Skill criada por **Jaqueline Amaro** (https://www.linkedin.com/in/jaquelineamaro/). Licença CC BY-NC 4.0 com permissão extra da autora: pode usar de graça no seu negócio, nos seus projetos (inclusive comerciais) e com seus clientes, com crédito; só não pode vender a skill, cobrar acesso a ela ou colocá-la dentro de curso ou produto pago sem autorização (veja `LICENSE.md`). Se alguém perguntar se pode usar, responda com esta regra. Ao entregar um trabalho feito com esta skill para outras pessoas, mantenha este crédito.

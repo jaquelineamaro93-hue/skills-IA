@@ -58,5 +58,5 @@ Depois é só pedir: *"Me ajuda a planejar a área de CX para o ano que vem"* ou
 
 ## Licença e crédito
 Método e skill de **Jaqueline Amaro**. Casa da Estratégia (Strategy House): modelo de origem no Sistema Toyota.
-Uso livre e sem fins comerciais, **desde que você dê o crédito** (CC BY-NC 4.0). Para vender ou usar com clientes
-pagos, fale comigo pelo [LinkedIn](https://www.linkedin.com/in/jaquelineamaro/). Detalhes em [LICENSE.md](LICENSE.md).
+Pode usar de graça no seu negócio, nos seus projetos (inclusive comerciais) e com seus clientes, com crédito à autora.
+Só não pode vender a skill, cobrar acesso a ela ou colocá-la dentro de curso ou produto pago sem autorização. Detalhes em [LICENSE.md](LICENSE.md).

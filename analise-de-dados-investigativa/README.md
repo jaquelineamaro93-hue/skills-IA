@@ -34,5 +34,6 @@ qualidade dos dados, cruza fontes e entrega oportunidades priorizadas com nível
 Depois é só pedir: *"Analisa esse export de leads e me diz o que estamos perdendo."*
 
 ## Licença e crédito
-Criado por **Jaqueline Amaro**. Uso livre e sem fins comerciais, **desde que você dê o crédito** (CC BY-NC 4.0).
-Para vender ou usar com clientes pagos, fale comigo pelo [LinkedIn](https://www.linkedin.com/in/jaquelineamaro/). Detalhes em [LICENSE.md](LICENSE.md).
+Criado por **Jaqueline Amaro**.
+Pode usar de graça no seu negócio, nos seus projetos (inclusive comerciais) e com seus clientes, com crédito à autora.
+Só não pode vender a skill, cobrar acesso a ela ou colocá-la dentro de curso ou produto pago sem autorização. Detalhes em [LICENSE.md](LICENSE.md).

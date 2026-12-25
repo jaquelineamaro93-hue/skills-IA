@@ -4,13 +4,22 @@ Criado por **Jaqueline Amaro** · [LinkedIn](https://www.linkedin.com/in/jaqueli
 
 Copyright (c) 2026 Jaqueline Amaro.
 
+## Pode usar? Resumo em 3 linhas
+- **Pode, de graça:** usar no seu negócio, nos seus projetos (inclusive comerciais) e no trabalho com seus clientes. Pode adaptar do seu jeito.
+- **Não pode sem autorização:** vender a skill, cobrar para alguém ter acesso a ela, colocar dentro de curso, pacote ou produto pago, ou revender como se fosse sua.
+- **Sempre:** dar o crédito a Jaqueline Amaro, com o link deste repositório.
+
 Esta skill tem **licença dupla**:
 
-## 1. Uso livre, sem fins comerciais, com crédito (CC BY-NC 4.0)
+## 1. Uso livre com crédito (CC BY-NC 4.0 + permissão extra da autora)
 Você pode **consultar, usar, copiar, adaptar e compartilhar** esta skill, de graça, desde que:
 - **Dê o crédito:** cite "Jaqueline Amaro" e o link deste repositório, e diga se fez alterações.
-- **Não use para fins comerciais:** não venda a skill nem versões dela, e não use em serviço pago, produto ou
-  trabalho para clientes pagantes sem autorização.
+- **Não venda a skill:** não venda, não cobre acesso e não coloque a skill ou versões dela dentro de produto,
+  curso ou pacote pago.
+
+**Permissão extra da autora** (além da CC BY-NC 4.0): você pode usar a skill para fazer o seu trabalho,
+mesmo com fins lucrativos, no seu próprio negócio ou atendendo clientes. Exemplo: usar a skill de distribuição
+para divulgar o seu produto ou o produto de um cliente é permitido. O que a licença proíbe é vender a skill em si.
 
 Texto completo da licença: https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br
 
@@ -18,7 +27,7 @@ Texto completo da licença: https://creativecommons.org/licenses/by-nc/4.0/deed.
 > "Automações n8n" por Jaqueline Amaro — https://github.com/jaquelineamaro93-hue/skills-IA — licença CC BY-NC 4.0
 
 ## 2. Licença comercial (com autorização)
-Quer vender, usar com clientes pagos, dentro da sua empresa com fins lucrativos ou num produto ou serviço pago?
+Quer vender a skill, incluir num curso, pacote, template ou produto pago, ou oferecer o acesso a ela como serviço?
 Fale com Jaqueline Amaro pelo [LinkedIn](https://www.linkedin.com/in/jaquelineamaro/) para combinar uma licença comercial.
 
 ## Serviços de terceiros e garantia

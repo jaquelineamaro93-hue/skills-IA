@@ -44,13 +44,22 @@ O README de cada skill traz o **checklist do que você precisa ter antes de come
 - LinkedIn: [linkedin.com/in/jaquelineamaro](https://www.linkedin.com/in/jaquelineamaro/)
 - Instagram: [@jaquedocrm1112](https://www.instagram.com/jaquedocrm1112/)
 
-## Licença e crédito
-As skills deste repositório foram criadas por **Jaqueline Amaro** e são de **uso livre, sem fins comerciais, com crédito**
-(CC BY-NC 4.0). Pode consultar, usar e adaptar; só não esqueça de citar quem fez:
+## Licença e crédito: pode usar?
+As skills deste repositório foram criadas por **Jaqueline Amaro**.
+
+| | |
+|---|---|
+| **Pode, de graça** | Usar no seu negócio, nos seus projetos (inclusive comerciais) e no trabalho com seus clientes. Adaptar do seu jeito. |
+| **Não pode sem autorização** | Vender a skill, cobrar para alguém ter acesso a ela, colocar dentro de curso, pacote ou produto pago, ou revender como se fosse sua. |
+| **Sempre** | Dar o crédito. |
+
+Exemplo: usar a skill de distribuição para divulgar o seu produto, ou o de um cliente, pode. Pegar a skill e vender como curso ou pacote, não.
+
+Como dar o crédito:
 
 > "[nome da skill]" por Jaqueline Amaro — https://github.com/jaquelineamaro93-hue/skills-IA
 
-Quer vender, usar com clientes pagos ou dentro de um serviço pago? Fale comigo pelo LinkedIn para uma licença comercial.
+A base é a licença CC BY-NC 4.0, com uma permissão extra da autora para uso no seu trabalho, mesmo com fins lucrativos. Quer vender ou incluir uma skill num produto pago? Fale comigo pelo LinkedIn para uma licença comercial.
 Os plugins `vendas` e `desenvolvimento-de-software` são adaptações de código aberto e seguem a licença Apache 2.0 de cada um.
 
 Dúvidas e novas skills: fale comigo pelo LinkedIn ou Instagram.
