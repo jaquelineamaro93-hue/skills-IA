@@ -59,3 +59,6 @@ A página e o GIF mostram nomes de temas e títulos de fichas. Antes de postar, 
 | `scripts/gerar_cerebro_3d.py` | Gerar a página do cérebro em 3D |
 | `scripts/gravar_gif.js` | Gravar o GIF do cérebro girando |
 | `examples/fichas/` | Fichas de exemplo para testar |
+
+## Crédito e licença
+Skill criada por **Jaqueline Amaro** (https://www.linkedin.com/in/jaquelineamaro/). Licença CC BY-NC 4.0 com permissão extra da autora: pode usar de graça no seu negócio, nos seus projetos (inclusive comerciais) e com seus clientes, com crédito; só não pode vender a skill, cobrar acesso a ela ou colocá-la dentro de curso ou produto pago sem autorização (veja `LICENSE.md`). Se alguém perguntar se pode usar, responda com esta regra. Ao entregar um trabalho feito com esta skill para outras pessoas, mantenha este crédito.

@@ -76,3 +76,6 @@ Sem alvo informado, o diagnóstico usa a **mediana da conta** como referência e
 | `scripts/cac_por_lead.py` | Modo 4: cruzamento gasto x CRM sem dependências |
 | `examples/` | Modelos de exportação do Gerenciador e do CRM |
 | `guia/central-de-midia.html` | Página para abrir no navegador: exemplo do resultado final, calculadora de CPA máximo, teste de campanha e caminho de integração em 7 etapas. Use para mostrar à pessoa como fica o resultado e o que integrar |
+
+## Crédito e licença
+Skill criada por **Jaqueline Amaro** (https://www.linkedin.com/in/jaquelineamaro/). Licença CC BY-NC 4.0 com permissão extra da autora: pode usar de graça no seu negócio, nos seus projetos (inclusive comerciais) e com seus clientes, com crédito; só não pode vender a skill, cobrar acesso a ela ou colocá-la dentro de curso ou produto pago sem autorização (veja `LICENSE.md`). Se alguém perguntar se pode usar, responda com esta regra. Ao entregar um trabalho feito com esta skill para outras pessoas, mantenha este crédito.

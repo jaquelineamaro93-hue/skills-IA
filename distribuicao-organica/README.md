@@ -56,4 +56,6 @@ distribuicao-organica/
 Não cria pessoas falsas fingindo ser clientes, não publica como robô, não pede senha e não manda mensagem em massa sem base legal. Quem aprova e publica é sempre uma pessoa.
 
 ## Licença
-CC BY-NC 4.0, com crédito à autora. Uso comercial mediante autorização. Veja `LICENSE.md`.
+Criado por **Jaqueline Amaro**.
+Pode usar de graça no seu negócio, nos seus projetos (inclusive comerciais) e com seus clientes, com crédito à autora.
+Só não pode vender a skill, cobrar acesso a ela ou colocá-la dentro de curso ou produto pago sem autorização. Detalhes em [LICENSE.md](LICENSE.md).

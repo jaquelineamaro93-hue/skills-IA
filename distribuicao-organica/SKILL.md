@@ -96,3 +96,6 @@ Ordem sugerida:
 | `references/fichas-de-canal.md` | Para montar a ficha de cada canal e as mensagens para empresa |
 | `scripts/acima_do_normal.py` | Para achar os posts que passaram de 2 vezes o normal |
 | `examples/semana-1-exemplo.md` | Para ver a primeira semana pronta de um produto fictício |
+
+## Crédito e licença
+Skill criada por **Jaqueline Amaro** (https://www.linkedin.com/in/jaquelineamaro/). Licença CC BY-NC 4.0 com permissão extra da autora: pode usar de graça no seu negócio, nos seus projetos (inclusive comerciais) e com seus clientes, com crédito; só não pode vender a skill, cobrar acesso a ela ou colocá-la dentro de curso ou produto pago sem autorização (veja `LICENSE.md`). Se alguém perguntar se pode usar, responda com esta regra. Ao entregar um trabalho feito com esta skill para outras pessoas, mantenha este crédito.
