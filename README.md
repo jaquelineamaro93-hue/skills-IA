@@ -42,7 +42,7 @@ O README de cada skill traz o **checklist do que você precisa ter antes de come
 
 ## Sobre a autora
 **Jaqueline Amaro** — especialista em CRM, CX e IA. Criadora da
-[SOMA Mentoria](https://www.somamentoria.com) e da [Conexão CRM](https://www.conexaocrm.com)
+[SOMA Mentoria](https://www.somamentoria.com) e da [Conexão CRM](https://conexaocrm.com)
 (CRM Academy + Mulheres de CRM).
 
 - LinkedIn: [linkedin.com/in/jaquelineamaro](https://www.linkedin.com/in/jaquelineamaro/)
